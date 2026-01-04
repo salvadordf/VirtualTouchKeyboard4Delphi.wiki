@@ -12,7 +12,7 @@ To compile and install VirtualTouchKeyboard4Delphi in Delphi 7, 8, 2005, 2006, 2
 * Download the latest version of VirtualTouchKeyboard4Delphi from [GitHub](https://github.com/salvadordf/VirtualTouchKeyboard4Delphi).
 * Decompress VirtualTouchKeyboard4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
-* Open the file _packages\VirtualTouchKeyboard4Delphi.dpk_ from Delphi which has VCL components.
+* Open the file _packages\VirtualTouchKeyboard4Delphi.dpk_ from Delphi.
 * Click on the Compile button.
 * Click on the Install button.
 
