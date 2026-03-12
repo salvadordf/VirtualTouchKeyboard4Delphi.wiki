@@ -7,7 +7,7 @@ To build and install VirtualTouchKeyboard4Delphi in Delphi XE2, XE3, XE4, XE6, X
 * Select the _Projects→Build all projects_ menu option. 
 * When the build process ends select the Install context menu option in VirtualTouchKeyboard4Delphi.bpl.
 
-To compile and install VirtualTouchKeyboard4Delphi in Delphi 7, 8, 2005, 2006, 2007, 2009, 2010 or XE you need to follow these steps :
+To compile and install VirtualTouchKeyboard4Delphi in Delphi 6, 7, 8, 2005, 2006, 2007, 2009, 2010 or XE you need to follow these steps :
 
 * Download the latest version of VirtualTouchKeyboard4Delphi from [GitHub](https://github.com/salvadordf/VirtualTouchKeyboard4Delphi).
 * Decompress VirtualTouchKeyboard4Delphi into a directory and make sure your user has write privileges in that directory.
